@@ -412,7 +412,7 @@ describe("tool calls", () => {
 		const sync = vi.spyOn(gmailOps, "sync");
 		const answer = await callTool("sync_mailbox", { mailboxId: address });
 		expect(answer.body.result).toEqual({
-			content: [{ type: "text", text: `sync_mailbox: this tool works on Gmail mailboxes, and "${address}" is an OpenMail mailbox.` }],
+			content: [{ type: "text", text: `sync_mailbox: this tool works on Gmail mailboxes, and "${address}" is an Alfred Mail mailbox.` }],
 			isError: true,
 		});
 		expect(sync).not.toHaveBeenCalled();

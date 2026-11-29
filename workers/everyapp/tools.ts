@@ -1,4 +1,5 @@
 /**
+ * Modified for the Alfred Mail rebrand by Alfred Automations Hub. See NOTICE.
  * The inbox's MCP tools, as a `defineTools()` catalog the Every App gateway
  * serves.
  *
@@ -22,7 +23,7 @@
  * and its sends to the person behind the MCP client, and a call reaches only
  * the mailboxes the caller may use (their own and the shared ones). The send
  * tools never send from a Gmail mailbox: a person sends Gmail mail with
- * OpenMail's own Send button.
+ * Alfred Mail's own Send button.
  *
  * Schemas are zod's, from `zod/v4` (inside the zod 3.25 the app pins for
  * @cloudflare/kumo), handed to the SDK as `{ jsonSchema, validate }`: that
@@ -230,7 +231,7 @@ export async function requireToolMailbox(
 }
 
 export const GMAIL_SEND_REFUSED =
-	"AI clients can't send from a Gmail mailbox. Save a draft instead (draft_reply or create_draft): the person reviews it and sends it from OpenMail or Gmail.";
+	"AI clients can't send from a Gmail mailbox. Save a draft instead (draft_reply or create_draft): the person reviews it and sends it from Alfred Mail or Gmail.";
 
 /** The mailbox a send tool sends from: one the caller may use, never a Gmail one. */
 async function requireSendingMailbox(env: Env, id: string, user: ToolContext["user"]): Promise<{ mailbox: string; env: Env }> {
@@ -243,7 +244,7 @@ async function requireSendingMailbox(env: Env, id: string, user: ToolContext["us
 }
 
 function senderNameMissing(mailbox: string): string {
-	return `"${mailbox}" has no sender name yet. Ask the person to set one in OpenMail (the mailbox's Settings, "Sender name"); nothing is sent until they do.`;
+	return `"${mailbox}" has no sender name yet. Ask the person to set one in Alfred Mail (the mailbox's Settings, "Sender name"); nothing is sent until they do.`;
 }
 
 /**
@@ -268,7 +269,7 @@ function withFromName(env: Env, mailbox: string, name: string): Env {
 async function requireGmailMailbox(env: Pick<Env, "BUCKET">, id: string, user: ToolContext["user"], tool: string): Promise<string> {
 	const { mailbox, settings } = await findToolMailbox(env, id, user);
 	if (settings.provider !== "gmail") {
-		throw new ToolError(`${tool}: this tool works on Gmail mailboxes, and "${mailbox}" is an OpenMail mailbox.`);
+		throw new ToolError(`${tool}: this tool works on Gmail mailboxes, and "${mailbox}" is an Alfred Mail mailbox.`);
 	}
 	return mailbox;
 }
@@ -536,7 +537,7 @@ export const tools = defineTools(
 		sync_mailbox: {
 			title: "Sync with Gmail",
 			description:
-				"Sync a Gmail mailbox now: send OpenMail's pending changes (drafts, labels, moves) to Gmail and pull new mail. This tool works on Gmail mailboxes. Gmail is experimental: it refuses unless the installation turned it on.",
+				"Sync a Gmail mailbox now: send Alfred Mail's pending changes (drafts, labels, moves) to Gmail and pull new mail. This tool works on Gmail mailboxes. Gmail is experimental: it refuses unless the installation turned it on.",
 			risk: "write",
 			input: plainSchema(z.object({ mailboxId })),
 			handler: async ({ mailboxId }, context) => {

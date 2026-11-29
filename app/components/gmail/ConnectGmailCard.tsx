@@ -1,4 +1,5 @@
 /**
+ * Modified for the Alfred Mail rebrand by Alfred Automations Hub. See NOTICE.
  * The home page's Gmail card, from `GET /api/v1/gmail/status`: Google not
  * set up on the Gateway (an admin's job), "Connect Gmail" (a full-page trip
  * to Google's consent, which comes back here; the only step), "Reconnect"
@@ -18,7 +19,7 @@ import { useCreateGmailMailbox, useGmailMailboxIds, useGmailStatus } from "~/que
 import { useMailbox, useMailboxes } from "~/queries/mailboxes";
 import { ApiError } from "~/services/api";
 
-/** A Gateway page: a full-page navigation, which comes back to OpenMail. */
+/** A Gateway page: a full-page navigation, which comes back to Alfred Mail. */
 function GatewayLink({ href, variant = "default", children }: { href: string; variant?: "default" | "outline" | "ghost"; children: ReactNode }) {
 	return (
 		<Button size="sm" variant={variant} render={<a href={href} />} nativeButton={false}>
@@ -74,14 +75,14 @@ export default function ConnectGmailCard() {
 	} else if (!connection) {
 		description = (
 			<>
-				Connect once, here in OpenMail, to read and answer your Gmail. The agent drafts replies, even while OpenMail
+				Connect once, here in Alfred Mail, to read and answer your Gmail. The agent drafts replies, even while Alfred Mail
 				is closed, and you send them.
 				{personalGmail}
 			</>
 		);
 		actions = status.connectUrl && <GatewayLink href={status.connectUrl}>Connect Gmail</GatewayLink>;
 	} else if (reconnect) {
-		description = "Google needs you to reconnect before OpenMail can reach your Gmail again.";
+		description = "Google needs you to reconnect before Alfred Mail can reach your Gmail again.";
 		actions = status.connectUrl && <GatewayLink href={status.connectUrl}>Reconnect</GatewayLink>;
 	} else if (!hasGmailMailbox) {
 		description = `Connected as ${connection.label}. Add your Gmail inbox to start.`;

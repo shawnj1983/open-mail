@@ -1,4 +1,5 @@
 /**
+ * Modified for the Alfred Mail rebrand by Alfred Automations Hub. See NOTICE.
  * Mounted once in the mailbox frame, under the top bar: runs the sync poll
  * for a Gmail mailbox (useGmailSync) and shows a one-line status ("Synced
  * 12 s ago", "Syncing…"), or a banner with a Reconnect link when Google needs
@@ -26,7 +27,7 @@ export default function GmailSync({ mailboxId }: { mailboxId: string | undefined
 				<TriangleAlert />
 				<AlertTitle>Reconnect Gmail to keep this inbox in sync</AlertTitle>
 				<AlertDescription className="flex flex-wrap items-center gap-x-3 gap-y-1">
-					<span>Google stopped letting OpenMail reach your Gmail. Your mail here is kept.</span>
+					<span>Google stopped letting Alfred Mail reach your Gmail. Your mail here is kept.</span>
 					{status?.connectUrl && (
 						<Button size="xs" variant="outline" render={<a href={status.connectUrl} />} nativeButton={false}>
 							Reconnect

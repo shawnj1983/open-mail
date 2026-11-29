@@ -1,6 +1,7 @@
 // Copyright (c) 2026 Cloudflare, Inc.
 // Licensed under the Apache 2.0 license found in the LICENSE file or at:
 //     https://opensource.org/licenses/Apache-2.0
+// Modified for the Alfred Mail rebrand by Alfred Automations Hub. See NOTICE.
 
 import { useQuery } from "@tanstack/react-query";
 import { ChevronLeft, ChevronRight, Ellipsis, Mail, Plus, Settings, Trash2, TriangleAlert } from "lucide-react";
@@ -52,6 +53,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "~
 import { Skeleton } from "~/components/ui/skeleton";
 import { useDocumentTitle } from "~/hooks/useDocumentTitle";
 import { cn } from "~/lib/cn";
+import { APP_DESCRIPTION, APP_NAME } from "~/lib/brand";
 import { formatListDate, mailboxDisplayName } from "~/lib/utils";
 // Gmail (docs/GMAIL.md): the connect card and the rows' Gmail tag.
 import ConnectGmailCard, { GmailMailboxBadge } from "~/components/gmail/ConnectGmailCard";
@@ -63,7 +65,10 @@ import { useCreateMailbox, useDeleteMailbox, useMailbox, useMailboxes } from "~/
 import api, { meQuery } from "~/services/api";
 
 export function meta() {
-	return [{ title: "Mailboxes · OpenMail" }];
+	return [
+		{ title: `Mailboxes · ${APP_NAME}` },
+		{ name: "description", content: APP_DESCRIPTION },
+	];
 }
 
 export default function HomeRoute() {
@@ -378,7 +383,7 @@ function HomeHeader() {
 				<span className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-xs">
 					<Mail className="size-4" aria-hidden />
 				</span>
-				OpenMail
+				Alfred Mail
 			</RouterLink>
 			<div className="ml-auto">
 				<AccountMenu />

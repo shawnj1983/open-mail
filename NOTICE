@@ -1,0 +1,62 @@
+Alfred Mail
+Alfred Automations Hub
+
+This distribution is Alfred Mail, a product of Alfred Automations Hub.
+Public contact: alfredautomationhub.me@proton.me.
+
+The name "Alfred" means Alfred Automations Hub. It is not a person's name.
+
+Alfred Mail is a derivative work of:
+
+  every-app/open-mail
+  https://github.com/every-app/open-mail
+  Apache License, Version 2.0
+
+which is itself a derivative of:
+
+  cloudflare/agentic-inbox
+  https://github.com/cloudflare/agentic-inbox
+  Copyright Cloudflare, Inc.
+  Apache License, Version 2.0
+
+The Apache License, Version 2.0, applies to this distribution. See the
+LICENSE file. The contents of this NOTICE are for informational purposes
+only and do not modify the License.
+
+Modifications
+-------------
+
+Files in this distribution were modified for the Alfred Mail rebrand
+(Apache License, Version 2.0, section 4). The modifications change the
+product's display name, page titles, meta text, the home wordmark, the
+npm package name, and attribution text that names the product. They do
+not change mail, agent, or gateway behavior, and they add no tracking
+and no secrets.
+
+Modified files include:
+
+  README.md
+  package.json                         package name alfred-mail
+  everyapp.config.ts                   display name and description
+                                       (the Every App id remains openmail)
+  app/lib/brand.ts                     added; shared display name
+  app/root.tsx                         document title and meta
+  app/hooks/useDocumentTitle.ts        tab title suffix
+  app/routes/home.tsx                  page title and wordmark
+  app/routes/not-found.tsx             page title
+  app/components/gmail/ConnectGmailCard.tsx
+  app/components/gmail/GmailSettings.tsx
+  app/components/gmail/GmailSync.tsx
+  workers/everyapp/tools.ts            product name in tool text
+  workers/everyapp/gmail/ops.ts        product name in a tool error
+  docs/EVERY_APP.md
+  docs/development.md
+  docs/self-hosting.md
+  docs/UI.md
+  docs/GMAIL.md
+  TODO.md                              decision record for the rebrand
+
+Copyright, patent, trademark, and attribution notices from the original
+works are retained in the source. That includes the Cloudflare copyright
+headers on source files and the CC BY 4.0 notice on the unmodified inbox
+icon SVGs in public/. No new image assets were added for this rebrand.
