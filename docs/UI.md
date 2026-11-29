@@ -1,6 +1,6 @@
-# OpenMail UI
+# Alfred Mail UI
 
-OpenMail's interface behaves like Gmail (layout, flows, keyboard) and looks like the other Every App apps (OpenSEO, OpenCRM): their shadcn kit on Base UI, lucide icons, sonner toasts and OpenSEO's theme tokens. It does not copy Gmail's visual styling (colors, Google Sans, pill shapes); where the two pull apart, the Every App look wins and the Gmail behavior stays.
+Alfred Mail's interface behaves like Gmail (layout, flows, keyboard) and looks like the other Every App apps (OpenSEO, OpenCRM): their shadcn kit on Base UI, lucide icons, sonner toasts and OpenSEO's theme tokens. It does not copy Gmail's visual styling (colors, Google Sans, pill shapes); where the two pull apart, the Every App look wins and the Gmail behavior stays. The home wordmark reads "Alfred Mail". Files were modified for that rebrand; see [NOTICE](../NOTICE).
 
 ## Kit
 
@@ -15,7 +15,7 @@ OpenMail's interface behaves like Gmail (layout, flows, keyboard) and looks like
 
 ```
 ┌───────────────────────────────────────────────────────────────────┐
-│ ☰  OpenMail ▾(mailbox switcher)   [ 🔍 Search mail         ⚙︎ ]  🤖 ⚙ (me) │  top bar, full width
+│ ☰  Alfred Mail ▾(mailbox switcher) [ 🔍 Search mail       ⚙︎ ]  🤖 ⚙ (me) │  top bar, full width
 ├───────────┬───────────────────────────────────────────────────────┤
 │ [Compose] │ ☐▾ ⟳ ⋮                                 1–25 of 312 ‹ › │
 │ Inbox  3  │───────────────────────────────────────────────────────│

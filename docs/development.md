@@ -1,4 +1,6 @@
-# Developing OpenMail
+# Developing Alfred Mail
+
+Alfred Mail is the product name (Alfred Automations Hub; contact alfredautomationhub.me@proton.me). Files were modified for that rebrand; see [NOTICE](../NOTICE). Local commands and the Every App id `openmail` are unchanged.
 
 ## Getting Started
 

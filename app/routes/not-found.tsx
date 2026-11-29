@@ -1,9 +1,11 @@
 // Copyright (c) 2026 Cloudflare, Inc.
 // Licensed under the Apache 2.0 license found in the LICENSE file or at:
 //     https://opensource.org/licenses/Apache-2.0
+// Modified for the Alfred Mail rebrand by Alfred Automations Hub. See NOTICE.
 
 import { FileQuestion } from "lucide-react";
 import { Link } from "react-router";
+import { APP_NAME } from "~/lib/brand";
 import { Button } from "~/components/ui/button";
 import {
 	Empty,
@@ -15,7 +17,10 @@ import {
 } from "~/components/ui/empty";
 
 export function meta() {
-	return [{ title: "Page not found · OpenMail" }];
+	return [
+		{ title: `Page not found · ${APP_NAME}` },
+		{ name: "description", content: "That page is not part of Alfred Mail." },
+	];
 }
 
 export default function NotFoundRoute() {

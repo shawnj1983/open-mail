@@ -1,4 +1,6 @@
-# OpenMail on Every App
+# Alfred Mail on Every App
+
+Alfred Mail is this fork's name, a product of Alfred Automations Hub (contact alfredautomationhub.me@proton.me). Files were modified for that rebrand; see [NOTICE](../NOTICE). The Every App id remains `openmail`. Recorded command output below still says OpenMail where that is what a past run printed.
 
 This fork runs [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox) as a private app behind an [Every App](https://github.com/every-app/every-app) gateway. It deploys as one Worker, `every-<orgKey>-openmail`, which the gateway reaches over a service binding. The Worker has no workers.dev URL, no routes and no app secrets. The gateway signs people in, brokers the model calls (the Gateway's default model provider, which its operator picks, or a pinned OpenRouter or Workers AI), sends the mail, and serves the MCP tools.
 

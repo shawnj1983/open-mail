@@ -1,4 +1,6 @@
-# Gmail in OpenMail: product spec and plan
+# Gmail in Alfred Mail: product spec and plan
+
+Alfred Mail is the product name (Alfred Automations Hub). Files were modified for that rebrand; see [NOTICE](../NOTICE). The Every App id remains `openmail`. Later sections may still say OpenMail where they describe the original port.
 
 Status: POC, on `t3/gmail-background` (draft PR #19: the `feat/gmail-provider` POC, brought onto main and onto Every App's simplified OAuth model, private-every-app `docs/design/2026-11-oauth-simplify.md`; GMAIL-STATUS.md). Nothing here goes to `everyapp` (main) until Ben has tried it.
 

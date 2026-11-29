@@ -1,10 +1,13 @@
+// Modified for the Alfred Mail rebrand by Alfred Automations Hub. See NOTICE.
 // The Every App manifest: what the gateway, the CLI and everyAppWorker()
 // know about this app. The Worker never imports this file.
+// The id stays "openmail" so existing installs, worker names, and
+// `everyapp configure openmail` keep working. The display name is Alfred Mail.
 export default {
   id: "openmail",
-  name: "OpenMail",
+  name: "Alfred Mail",
   description:
-    "A team inbox with an AI agent: receive, read, draft and send email on your own domain.",
+    "Alfred Mail, an Alfred Automations Hub inbox: receive, read, draft and send email on your own domain.",
   icon: "/everyapp-icon.svg",
   resources: {
     // SQLite Durable Objects, exported by workers/app.ts. MAILBOX holds one
@@ -68,12 +71,12 @@ export default {
       why: "Only for a Worker built with AI_PROVIDER=workers-ai: it calls Workers AI's own route instead of the default model.",
       providers: ["workers-ai"],
     },
-    // Experimental and off by default: OpenMail shows nothing of Gmail
+    // Experimental and off by default: Alfred Mail shows nothing of Gmail
     // until EXPERIMENTAL_GMAIL is true (workers/everyapp/gmail/flag.ts).
     // Optional, so the Google client isn't needed to open the app.
     gmail: {
       name: "Gmail (experimental)",
-      why: "Mirrors each person's own Gmail in OpenMail, with the agent's reply drafts. Experimental: off unless EXPERIMENTAL_GMAIL is true.",
+      why: "Mirrors each person's own Gmail in Alfred Mail, with the agent's reply drafts. Experimental: off unless EXPERIMENTAL_GMAIL is true.",
       steps: [
         "Set up the Gateway's Google OAuth client: `everyapp secret set GOOGLE_WORKSPACE_CLIENT_ID GOOGLE_WORKSPACE_CLIENT_SECRET`.",
         "Set EXPERIMENTAL_GMAIL to true with `everyapp configure openmail`.",
@@ -97,13 +100,13 @@ export default {
     },
     // Each person's own Gmail, through the Gateway's held-token proxy
     // (docs/GMAIL.md). Optional: only the experimental `gmail` feature
-    // above lists it. A person connects once, in OpenMail, and Google's
+    // above lists it. A person connects once, in Alfred Mail, and Google's
     // screen shows exactly these two scopes. gmail.modify covers reading,
-    // drafts, labels and trash; gmail.send is for Send in OpenMail. The
+    // drafts, labels and trash; gmail.send is for Send in Alfred Mail. The
     // Gateway adds the sign-in scopes for the account's name itself, and
     // refuses a token that holds more than these.
     //
-    // GmailSync's alarm uses the same connection while OpenMail is closed
+    // GmailSync's alarm uses the same connection while Alfred Mail is closed
     // (for: { background: true, userId }): it syncs and writes the agent's
     // reply drafts. It never sends: only a person's own Send does.
     "google-workspace": {
