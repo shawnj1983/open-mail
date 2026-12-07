@@ -4,7 +4,7 @@
 >
 > Mail on your own domain arrives through Cloudflare Email Routing. The agent reads each new message and drafts a reply; nothing goes out until you confirm.
 
-Alfred Mail is a product of Alfred Automations Hub. Public contact: [alfredaihub@proton.me](mailto:alfredaihub@proton.me).
+Alfred Mail is a product of Alfred Automations Hub. Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me).
 
 ## Features
 
