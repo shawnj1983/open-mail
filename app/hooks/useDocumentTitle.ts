@@ -1,13 +1,13 @@
 // Copyright (c) 2026 Cloudflare, Inc.
 // Licensed under the Apache 2.0 license found in the LICENSE file or at:
 //     https://opensource.org/licenses/Apache-2.0
+// Modified for the Alfred Mail rebrand by Alfred Automations Hub. See NOTICE.
 
 import { useEffect } from "react";
-
-const APP_NAME = "OpenMail";
+import { APP_NAME } from "~/lib/brand";
 
 /**
- * The browser tab: "Page · Mailbox · OpenMail", the shape the other
+ * The browser tab: "Page · Mailbox · Alfred Mail", the shape the other
  * Every App apps title theirs with, so two open mailboxes read as two tabs.
  * Empty parts are left out. The Layout's <title> is what shows before this
  * runs.

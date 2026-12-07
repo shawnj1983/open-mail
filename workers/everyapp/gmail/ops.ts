@@ -1,4 +1,5 @@
 /**
+ * Modified for the Alfred Mail rebrand by Alfred Automations Hub. See NOTICE.
  * The Gmail side of the MCP tools (`GmailOps` in ../gmail-tools-port.ts):
  * each call goes to the mailbox's GmailSync, for the person behind the
  * tool call's request, as the routes' calls do (./routes.ts).
@@ -8,7 +9,7 @@ import type { GmailOps } from "../gmail-tools-port";
 import { forwardTarget, gmailSyncOf, type GmailErrorInfo } from "./target";
 
 function refused(error: GmailErrorInfo): never {
-	const hint = error.reconnect ? " Reconnect Google from OpenMail's home page, then try again." : "";
+	const hint = error.reconnect ? " Reconnect Google from Alfred Mail's home page, then try again." : "";
 	throw new ToolError(`Gmail refused: ${error.message}.${hint}`);
 }
 

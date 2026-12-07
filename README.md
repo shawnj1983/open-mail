@@ -1,8 +1,10 @@
-# OpenMail
+# Alfred Mail
 
-> **An inbox where an AI agent drafts your replies and you hit send.**
+> **An Alfred Automations Hub inbox where an agent drafts your replies and you hit send.**
 >
 > Mail on your own domain arrives through Cloudflare Email Routing. The agent reads each new message and drafts a reply; nothing goes out until you confirm.
+
+Alfred Mail is a product of Alfred Automations Hub. Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me).
 
 ## Features
 
@@ -13,7 +15,9 @@
 - Each mailbox in its own Durable Object with SQLite; attachments in R2.
 - MCP tools for your AI clients, acting on a mailbox by its address.
 
-## Install on EveryApp
+## Install on Every App
+
+The gateway still installs this app under the id `openmail`. The name people see is Alfred Mail.
 
 ```bash
 pnpm everyapp install https://github.com/every-app/open-mail
@@ -24,6 +28,8 @@ Needs a model key (OpenRouter first), a mail domain on Cloudflare with Email Sen
 
 Development: [docs/development.md](docs/development.md). Self-hosting: [docs/self-hosting.md](docs/self-hosting.md). Full runbook and every change from upstream: [docs/EVERY_APP.md](docs/EVERY_APP.md).
 
-## Thanks
+## License and modifications
 
-OpenMail is a fork of Cloudflare's [agentic-inbox](https://github.com/cloudflare/agentic-inbox) (Apache-2.0; see the [blog post](https://blog.cloudflare.com/email-for-agents/)), modified to run behind an Every App gateway. Thanks to the Cloudflare team for building it. It is not an official Cloudflare product. Upstream's license is kept in [LICENSE](LICENSE), and the changes are this fork's own, under the same license.
+Alfred Mail is a rebranded fork of [every-app/open-mail](https://github.com/every-app/open-mail), which forks Cloudflare's [agentic-inbox](https://github.com/cloudflare/agentic-inbox) (Apache-2.0; see the [blog post](https://blog.cloudflare.com/email-for-agents/)). Thanks to the Cloudflare team for building the original inbox. It is not an official Cloudflare product.
+
+Files in this distribution were modified for the Alfred Mail rebrand (Apache License 2.0, section 4). The list of those files, and the retained upstream notices, are in [NOTICE](NOTICE). The license itself is unchanged: [LICENSE](LICENSE). These modifications are distributed under the same Apache-2.0 license. The name Alfred means Alfred Automations Hub.

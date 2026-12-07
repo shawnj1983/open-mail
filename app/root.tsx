@@ -1,6 +1,7 @@
 // Copyright (c) 2026 Cloudflare, Inc.
 // Licensed under the Apache 2.0 license found in the LICENSE file or at:
 //     https://opensource.org/licenses/Apache-2.0
+// Modified for the Alfred Mail rebrand by Alfred Automations Hub. See NOTICE.
 
 import { TriangleAlert } from "lucide-react";
 import { MutationCache, QueryClient, QueryClientProvider } from "@tanstack/react-query";
@@ -25,6 +26,7 @@ import {
 } from "~/components/ui/empty";
 import { Spinner } from "~/components/ui/spinner";
 import { TooltipProvider } from "~/components/ui/tooltip";
+import { APP_DESCRIPTION, APP_NAME } from "~/lib/brand";
 import { themePreferenceInitScript, useThemePreference } from "~/lib/theme";
 import { ApiError } from "~/services/api";
 import "./index.css";
@@ -82,7 +84,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
 					sizes="48x48 32x32 16x16"
 				/>
 				<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-				<title>OpenMail</title>
+				<meta name="application-name" content={APP_NAME} />
+				<meta name="description" content={APP_DESCRIPTION} />
+				<title>{APP_NAME}</title>
 				<Meta />
 				<Links />
 			</head>

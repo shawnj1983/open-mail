@@ -1,7 +1,8 @@
 {
-	"name": "openmail",
+	"name": "alfred-mail",
 	"version": "0.1.0",
 	"private": true,
+	"description": "Alfred Mail, an Alfred Automations Hub inbox. Files were modified for the Alfred rebrand; see NOTICE. Apache-2.0.",
 	"license": "Apache-2.0",
 	"type": "module",
 	"packageManager": "pnpm@10.34.5",
