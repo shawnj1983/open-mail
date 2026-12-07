@@ -1,6 +1,6 @@
 # Self-hosting Alfred Mail
 
-Alfred Mail, a product of Alfred Automations Hub (contact alfredautomationhub.me@proton.me), lets you send, receive, and manage emails through a modern web interface -- all powered by your own Cloudflare account. Files were modified for the Alfred rebrand; see [NOTICE](../NOTICE). The Every App id remains `openmail`. Incoming emails arrive via [Cloudflare Email Routing](https://developers.cloudflare.com/email-routing/), each mailbox is isolated in its own [Durable Object](https://developers.cloudflare.com/durable-objects/) with a SQLite database, and attachments are stored in [R2](https://developers.cloudflare.com/r2/).
+Alfred Mail, a product of Alfred Automations Hub (contact alfredaihub@proton.me), lets you send, receive, and manage emails through a modern web interface -- all powered by your own Cloudflare account. Files were modified for the Alfred rebrand; see [NOTICE](../NOTICE). The Every App id remains `openmail`. Incoming emails arrive via [Cloudflare Email Routing](https://developers.cloudflare.com/email-routing/), each mailbox is isolated in its own [Durable Object](https://developers.cloudflare.com/durable-objects/) with a SQLite database, and attachments are stored in [R2](https://developers.cloudflare.com/r2/).
 
 An **AI-powered Email Agent** can read your inbox, search conversations, and draft replies -- built with the [Cloudflare Agents SDK](https://developers.cloudflare.com/agents/), on the model your Every App gateway's default model provider serves (or a pinned OpenRouter or Workers AI).
 
